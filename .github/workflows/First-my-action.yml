@@ -1,0 +1,11 @@
+name: Monnish first workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hi Monnish
+        run: echo "Hi Da Monnish"
+      - name: Bye
+        run: echo "Hi Di Sangeettha"
+  
